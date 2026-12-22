@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T01:13:50.921Z",
+  "updatedAt": "2026-12-22T03:18:38.338Z",
   "source": {
     "channelId": "UCznImSIaxZR7fdLCICLdgaQ",
-    "videoCount": 1012,
+    "videoCount": 1017,
     "oracleCount": 74,
     "market": "Yahoo Finance daily chart"
   },
@@ -22,10 +22,10 @@
       "reviewStatus": "APPROVED",
       "sessionDate": "2026-12-21",
       "open": 5212.93994140625,
-      "close": 5171.93994140625,
-      "marketReturn": -0.007865043614705414,
-      "actual": "DOWN",
-      "outcome": "OPPOSITE"
+      "close": 5290.33984375,
+      "marketReturn": 0.014847648968476346,
+      "actual": "UP",
+      "outcome": "SAME"
     },
     {
       "id": 2,
